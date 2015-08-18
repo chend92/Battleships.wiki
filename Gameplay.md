@@ -1,7 +1,7 @@
 #How to Play
 
 ##About the Game
-Battleships is a two player turn based strategy game. The game is played on two  grids, one for each player. The aim of the game is to destroy all of your opponents ships, thus winning the game.
+Battleships is a two player turn based strategy game. The game is played on four grids, two for each player. The aim of the game is to destroy all of your opponents ships, thus winning the game.
 
 ##Setting Up
 At the beginning of the game both players place a group of ships on the board. During this phase and throughout the game you will not see where your opponent has placed their ships. A ship may be placed vertically, horizontally or diagonally across the board. Once this has been done the two players decide who will guess first and who will guess second.
