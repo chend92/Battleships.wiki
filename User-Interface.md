@@ -1,5 +1,6 @@
 <!-- For any of the screens you have noted, describe the details. Be particular for the ingame
 interaction the player does. -->
+<!-- PAGE HAS DEPENDENCY: Game Screens and Flow -->
 <h2>Screen Template</h2>
 <h3>Parent Screen</h3>
 <p>[Parent]</p>
