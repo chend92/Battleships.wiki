@@ -7,7 +7,7 @@
 <p>Top-down full-colour minimalistic.</p>
 <h2>Audio Style</h2>
 <h3>Music</h3>
-<p>???</p>
+<p>Generic military music on main menu + submenus, none during gameplay.</p>
 <h3>SFX</h3>
 <ul>
 <li>Cannons firing</li>
