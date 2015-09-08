@@ -5,6 +5,7 @@
 * Cour:
 * ffaccess:
 * maven_pro_regular:
+
 ###Pictures
 * Deploy:
 * Deploy_Button_HI:
@@ -30,6 +31,21 @@
 * Splash:
 * SplashBack:
 * SwinGameAni.jpg:
+
+###Sounds
+* Error:
+* Hit:
+* Horrordrone:
+* Lose:
+* Sink:
+* SwinGameStart.ogg:
+* Watershot:
+* Winner:
+
+## Build Files:
+* Build.sh
+* Clean.sh
+* Run.sh
 
 ##Game Files
 * DeploymentController:
